@@ -1,0 +1,14 @@
+{
+  "name": "assignment_6_node_web_server",
+  "version": "1.0.0",
+  "description": "- Install Node.js. - Open this folder in VS Code or a terminal.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
